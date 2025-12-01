@@ -1,0 +1,58 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 3
+  tags:
+  - ZB
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - 
+  - Water
+  - UI
+  - pereti
+  - podea
+  - arme
+  - jucator
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: Default
+    uniqueID: 0
+    locked: 0
+  - name: podea
+    uniqueID: 2300178265
+    locked: 0
+  - name: arme
+    uniqueID: 2922453041
+    locked: 0
+  - name: jucator
+    uniqueID: 3555639823
+    locked: 0
+  - name: pereti
+    uniqueID: 1889269797
+    locked: 0
+  m_RenderingLayers:
+  - Default
